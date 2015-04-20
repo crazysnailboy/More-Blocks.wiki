@@ -1,3 +1,8 @@
+##### 0.1.4 (2015.04.20)
+
+* Added ladders for all wood variants
+* Added prismarine pillars
+* Fixed crafting bug with vanilla stone slab variants
 
 ##### 0.1.3 (2015.04.03)
 
